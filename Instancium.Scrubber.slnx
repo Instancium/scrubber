@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Instancium.Scrubber/Instancium.Scrubber.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Instancium.Scrubber.Tests/Instancium.Scrubber.Tests.csproj" />
+  </Folder>
+</Solution>
